@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Saya</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            scroll-behavior: smooth;
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            width: 100%;
+            background: #4A90E2;
+            padding: 15px 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            text-align: center;
+            z-index: 1000;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 850px;
+            margin: auto;
+            padding: 30px;
+            background: #fff;
+            margin-top: 120px;
+            /* agar tidak tertutup navbar */
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            border: 3px solid #4A90E2;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #4A90E2;
+            border-left: 4px solid #4A90E2;
+            padding-left: 8px;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="#tentang">Tentang Saya</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#foto-galeri-saya">Foto galeri saya</a>
+        <a href="#kontak">Kontak</a>
+    </div>
+
+    <div class="container">
+        <div class="profile">
+            <img src="w.jpg" Foto Profil">
+
+            <h1>Mohammad Mauwildan Zubaillah</h1>
+            <p>Profesi / Bidang Keahlian</p>
+        </div>
+
+        <h2 id="tentang">Tentang Saya</h2>
+        <p>
+            Saya adalah individu yang penuh rasa ingin tahu dan selalu tertarik untuk mengeksplorasi ide-ide baru. Saya
+            percaya bahwa kreativitas dan ketekunan dapat membuka banyak peluang dan membawa perubahan yang baik.
+        </p>
+
+
+        <h2 id="proyek">Proyek</h2>
+        <ul>
+            <li><strong>Proyek A:</strong> Website company profile responsif menggunakan HTML, CSS, dan JavaScript.</li>
+            <li><strong>Proyek B:</strong> Sistem login & dashboard (PHP/Node.js) + autentikasi pengguna.</li>
+        </ul>
+
+        <section class="gallery-section">
+            <h2>Foto galeri saya</h2>
+            <div class="gallery">
+                <img src="1.jpeg" alt="Gallery 1" height="250" width="200">
+                <img src="2.jpeg" alt="Gallery 2" height="250" width="200">
+                <img src="23.jpeg" alt="Gallery 3" height="250" width="200">
+                <img src="3.jpeg" alt="Gallery 4" height="250" width="200">
+                <img src="5.jpeg" alt="Gallery 5" height="250" width="200">
+                <img src="9.jpeg" alt="Gallery 6" height="250" width="200">
+            </div>
+        </section>
+
+        <h2 id="kontak">Kontak</h2>
+        <p>Email: mohammadzubaidilah@gmail.com</p>
+        <p>GitHub: <a href="https://github.com/willand009/web-portofolio-wildan" target="_blank">
+                Link GitHub
+            </a></p>
+        <p>Instagram: <a href="https://www.instagram.com/mauwildanxz_?igsh=MTg4Nnh2ZHkxbHR4ZA==" target="_blank">Link
+                IG</a></p>
+
+        <div class="footer">
+            © 2025 - Portfolio Kamu
+        </div>
+    </div>
+
+</body>
+
+</html>
